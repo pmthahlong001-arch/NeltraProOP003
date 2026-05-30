@@ -1,0 +1,25 @@
+name: NeltraProOp
+version: 1.0.0
+main: me.longka.neltraproop.NeltraProOp
+api-version: '1.21'
+folia-supported: true
+description: AntiOp + OP Password Protection | Dev For LongKa
+
+commands:
+  neltraproop:
+    description: Quản lý NeltraProOp
+    usage: /neltraproop <reload|info>
+  pas:
+    description: Xác thực mật khẩu OP
+    usage: /pas <mật khẩu>
+  login:
+    description: Placeholder
+    usage: /login
+  register:
+    description: Placeholder
+    usage: /register
+
+permissions:
+  neltraproop.admin:
+    description: Quyền quản trị
+    default: op
